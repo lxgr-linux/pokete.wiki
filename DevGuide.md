@@ -1,4 +1,3 @@
-# TESTTESTESTS
 # Development guide for Pokete
 This guide only handles adding new types, attacks and Poketes to Pokete, for further information on class and function syntax see the html documentation or `$ pydoc <file>`.
 

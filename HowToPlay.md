@@ -1,4 +1,3 @@
-# TESTESTEST
 # Pokete - How to play
 
 ## Contents
